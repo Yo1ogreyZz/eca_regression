@@ -1,0 +1,32 @@
+# ── Dataset (large CSV / JSON, not in repo) ───────────────────────────────────
+dataset/*.csv
+dataset/*.json
+
+# ── All experiment outputs ────────────────────────────────────────────────────
+outputs/
+
+# ── Training logs ─────────────────────────────────────────────────────────────
+*.log
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ── Common ML artefacts (in case they end up at root) ─────────────────────────
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# ── Claude Code internal ──────────────────────────────────────────────────────
+.claude/
+
+# ── OS / editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
