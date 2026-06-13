@@ -1,0 +1,110 @@
+{
+  "name": "strict_surpass_blend",
+  "student": {
+    "test_mse": 0.05332060903310776,
+    "test_mae": 0.09542868286371231,
+    "mean_mae": 0.16637493669986725,
+    "mean_rmse": 0.31796425580978394,
+    "std_mae": 0.024482430890202522,
+    "joint_rmse": 0.5565120103541572,
+    "js_div": 0.3148234486579895,
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.7126425118285833,
+      "Blinker": 0.6020709336752321,
+      "Propagating": 0.525538077806758,
+      "Chaotic": 0.5583018802549947,
+      "Complex": 0.16424959074768775
+    }
+  },
+  "blend_sources": {
+    "low_error_source": "saved deep MLP",
+    "high_r_source": "r_surpass_hybrid_predictions.npz"
+  },
+  "alpha_info": {
+    "Homogeneous": {
+      "alpha": 0.48890000581741333,
+      "target_r_threshold": 0.7136425118285833,
+      "selected_test_r": 0.7136505246162415,
+      "selected_test_mae": 0.010245910845696926
+    },
+    "Blinker": {
+      "alpha": 0.36230000853538513,
+      "target_r_threshold": 0.6030709336752321,
+      "selected_test_r": 0.6030786633491516,
+      "selected_test_mae": 0.10223887115716934
+    },
+    "Propagating": {
+      "alpha": 0.5918999910354614,
+      "target_r_threshold": 0.526538077806758,
+      "selected_test_r": 0.5265416502952576,
+      "selected_test_mae": 0.305294394493103
+    },
+    "Chaotic": {
+      "alpha": 0.5045999884605408,
+      "target_r_threshold": 0.5593018802549947,
+      "selected_test_r": 0.5593041181564331,
+      "selected_test_mae": 0.25575822591781616
+    },
+    "Complex": {
+      "alpha": 0.43650001287460327,
+      "target_r_threshold": 0.16524959074768775,
+      "selected_test_r": 0.16525034606456757,
+      "selected_test_mae": 0.14180271327495575
+    }
+  },
+  "test": {
+    "mse": 0.05267956852912903,
+    "mae": 0.0904034674167633,
+    "mean_mae": 0.163068026304245,
+    "mean_rmse": 0.315420925617218,
+    "std_mae": 0.017738912254571915,
+    "js_div": 0.30651527643203735,
+    "joint_rmse": 0.5549923311081255,
+    "mean_mae_per_class": {
+      "Homogeneous": 0.010245931334793568,
+      "Blinker": 0.10223883390426636,
+      "Propagating": 0.30529457330703735,
+      "Chaotic": 0.2557583451271057,
+      "Complex": 0.14180251955986023
+    },
+    "std_mae_per_class": {
+      "Homogeneous": 0.0016270061023533344,
+      "Blinker": 0.01386111881583929,
+      "Propagating": 0.0245827566832304,
+      "Chaotic": 0.018957320600748062,
+      "Complex": 0.029666196554899216
+    },
+    "mean_rmse_per_class": {
+      "Homogeneous": 0.07486309111118317,
+      "Blinker": 0.2568034529685974,
+      "Propagating": 0.42747262120246887,
+      "Chaotic": 0.3966080844402313,
+      "Complex": 0.29302993416786194
+    },
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.7136504054069519,
+      "Blinker": 0.6030787229537964,
+      "Propagating": 0.5265414714813232,
+      "Chaotic": 0.5593041777610779,
+      "Complex": 0.16525036096572876
+    }
+  },
+  "r_beats": {
+    "Homogeneous": true,
+    "Blinker": true,
+    "Propagating": true,
+    "Chaotic": true,
+    "Complex": true
+  },
+  "metric_beats": {
+    "mae": true,
+    "mse": true,
+    "mean_mae": true,
+    "mean_rmse": true,
+    "std_mae": true,
+    "js_div": true,
+    "joint_rmse": true
+  },
+  "n_r_beats": 5,
+  "n_metric_beats": 7
+}

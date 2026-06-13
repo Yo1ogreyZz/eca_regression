@@ -1,0 +1,63 @@
+{
+  "out_root": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_100000rules_20seeds_complete",
+  "seed_level_csv": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_100000rules_20seeds_complete/seed_level_predictions_100000rules_20seeds_guard_corrected.csv",
+  "rule_level_csv": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_100000rules_20seeds_complete/rule_level_mean_std_100000rules_20seeds_guard_corrected.csv",
+  "readme_md": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_100000rules_20seeds_complete/README.md",
+  "total_seed_level_rows": 2000000,
+  "total_unique_rules": 100000,
+  "expected_seeds_per_rule": 20,
+  "incomplete_rule_count": 0,
+  "incomplete_rule_ids_preview": [],
+  "source_summaries": [
+    {
+      "source_batch": "large_inference_30000rules_20seeds_guarded",
+      "input_csv": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_30000rules_20seeds_guarded/merged/seed_level_predictions_best_overall_30000rules_20seeds_guard_corrected.csv",
+      "seed_level_rows": 600000,
+      "unique_rules": 30000
+    },
+    {
+      "source_batch": "large_inference_70000rules_20seeds_guarded_nonoverlap",
+      "input_csv": "/home/users/nus/e1539072/scratch/Cellular_Automaton/large_inference_70000rules_20seeds_guarded_nonoverlap/merged/seed_level_predictions_best_overall_70000rules_20seeds_guard_corrected.csv",
+      "seed_level_rows": 1400000,
+      "unique_rules": 70000
+    }
+  ],
+  "source_rule_totals": {
+    "large_inference_70000rules_20seeds_guarded_nonoverlap": 70000,
+    "large_inference_30000rules_20seeds_guarded": 30000
+  },
+  "source_seed_totals": {
+    "large_inference_70000rules_20seeds_guarded_nonoverlap": 1400000,
+    "large_inference_30000rules_20seeds_guarded": 600000
+  },
+  "class_names_normalized": [
+    "Homogeneous",
+    "Blinker",
+    "Propagating",
+    "Chaotic",
+    "Complex"
+  ],
+  "class_name_normalization": {
+    "Stable": "Blinker",
+    "Propagate": "Propagating",
+    "Propagator": "Propagating"
+  },
+  "probability_columns_aggregated": {
+    "raw": [
+      "prob_homogeneous",
+      "prob_blinker",
+      "prob_propagator",
+      "prob_chaotic",
+      "prob_complex"
+    ],
+    "guarded": [
+      "prob_guarded_homogeneous",
+      "prob_guarded_blinker",
+      "prob_guarded_propagator",
+      "prob_guarded_chaotic",
+      "prob_guarded_complex"
+    ]
+  },
+  "std_definition": "population standard deviation across the 20 observed seeds per rule (ddof=0)",
+  "aggregation_unit": "rule_id"
+}

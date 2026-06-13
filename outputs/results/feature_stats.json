@@ -1,0 +1,18 @@
+{
+  "n_rules": 100000,
+  "n_features": 70,
+  "lambda_mean": 0.49987876415252686,
+  "lambda_std": 0.0883152037858963,
+  "frac_quiescent": 0.501039981842041,
+  "frac_anti_quiescent": 0.49939000606536865,
+  "frac_lr_symmetric": 0.0002699999895412475,
+  "frac_totalistic": 0.0,
+  "frac_outer_totalistic": 0.0,
+  "z_param_mean": 0.49988123774528503,
+  "split_sizes": {
+    "train": 70000,
+    "val": 10000,
+    "test": 20000
+  },
+  "extraction_time_s": 0.09
+}
