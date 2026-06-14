@@ -57,18 +57,20 @@ def main():
         test_idx    = te,          # monitored each epoch for the test curve
         mixed_mask  = mixed_mask,
         # model hyper-params
-        d_model     = 128,
-        n_heads     = 8,
-        n_layers    = 4,
-        d_ff        = 256,
-        dropout     = 0.1,
+        d_model      = 128,
+        n_heads      = 8,
+        n_layers     = 4,
+        d_ff         = 256,
+        dropout      = 0.2,        # 0.1→0.2: 更强正则，抑制 train-val 差距
         # training hyper-params
-        n_epochs    = 500,
-        batch_size  = 2048,
-        lr          = 3e-4,
-        weight_decay= 1e-4,
-        patience    = 40,
-        lambda_prob = 0.02,
+        n_epochs     = 600,        # 上限扩大，给 warm restart 后充分时间
+        batch_size   = 2048,
+        lr           = 3e-4,
+        weight_decay = 5e-4,       # 1e-4→5e-4: L2 正则加强
+        patience     = 60,         # 40→60: 允许 warm restart 后有足够窗口
+        lambda_prob  = 0.02,
+        early_stop_on = "mae",     # Val MAE 早停：epoch 70 时 MAE 仍在下降
+        cosine_T0    = 50,         # 100→50: 第一次 restart 在 epoch 50，保证被利用
     )
 
     # ── Save model ────────────────────────────────────────────────────────────

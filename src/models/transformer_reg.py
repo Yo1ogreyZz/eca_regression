@@ -209,12 +209,14 @@ def train_transformer(
     d_ff:         int   = 256,
     dropout:      float = 0.1,
     # training
-    n_epochs:     int   = 500,
-    batch_size:   int   = 2048,
-    lr:           float = 3e-4,
-    weight_decay: float = 1e-4,
-    patience:     int   = 40,
-    lambda_prob:  float = 0.02,
+    n_epochs:       int   = 500,
+    batch_size:     int   = 2048,
+    lr:             float = 3e-4,
+    weight_decay:   float = 1e-4,
+    patience:       int   = 40,
+    lambda_prob:    float = 0.02,
+    early_stop_on:  str   = "mse",   # "mse" or "mae"
+    cosine_T0:      int   = 100,     # CosineAnnealingWarmRestarts T_0
 ) -> tuple:
     """
     Train FTTransformerRegressor.
@@ -278,7 +280,7 @@ def train_transformer(
         model.parameters(), lr=lr, weight_decay=weight_decay,
     )
     scheduler = torch.optim.lr_scheduler.CosineAnnealingWarmRestarts(
-        optimizer, T_0=100, T_mult=2, eta_min=1e-5,
+        optimizer, T_0=cosine_T0, T_mult=2, eta_min=1e-5,
     )
 
     history = {k: [] for k in
@@ -388,8 +390,11 @@ def train_transformer(
             row += f"  {lr_now:>8.2e}"
             _log(row)
 
-        if va_mse < best_val:
-            best_val   = va_mse
+        # Early-stop criterion: MSE or MAE (MAE is more robust to outliers)
+        val_criterion = va_mae if early_stop_on == "mae" else va_mse
+
+        if val_criterion < best_val:
+            best_val   = val_criterion
             best_state = {k: v.cpu().clone() for k, v in model.state_dict().items()}
             no_improve = 0
         else:
