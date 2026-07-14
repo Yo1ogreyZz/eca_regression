@@ -1,0 +1,6 @@
+{
+  "name": "seed_level_1m_full_gnn_cpu_attempt",
+  "status": "stopped_before_first_epoch_checkpoint",
+  "reason": "CPU-only rule-transition GNN full 1M continuation did not reach epoch 1 validation after several minutes; graph gather/backward pass is the bottleneck. Proper full training should be rerun with GPU/MPS or optimized graph kernels.",
+  "promoted_over_current_best": false
+}

@@ -1,0 +1,66 @@
+{
+  "name": "seed_level_1m_holdout_robustness_audit",
+  "note": "This is a split-half robustness audit of the already-used held-out test set. It is not a truly fresh untouched test set; a truly clean result requires reserving a new final test split before further model selection or generating new labeled rules.",
+  "rows": {
+    "test_half_a": {
+      "previous_family": {
+        "mae": 0.06939297169446945,
+        "mse": 0.040083836764097214,
+        "mean_mae": 0.11867864429950714,
+        "mean_rmse": 0.27040648460388184,
+        "std_mae": 0.020107300952076912,
+        "js_div": 0.22230960428714752,
+        "joint_rmse": 0.41654741764068604
+      },
+      "current_graph_refined": {
+        "mae": 0.06929636001586914,
+        "mse": 0.04007759317755699,
+        "mean_mae": 0.11849857121706009,
+        "mean_rmse": 0.2703816294670105,
+        "std_mae": 0.02009413205087185,
+        "js_div": 0.22225302457809448,
+        "joint_rmse": 0.4160417914390564
+      },
+      "improvement_pct": {
+        "mae": 0.13922401107951274,
+        "mse": 0.015576319644666603,
+        "mean_mae": 0.1517316645382339,
+        "mean_rmse": 0.009191768055321658,
+        "std_mae": 0.06549313225305176,
+        "js_div": 0.025450861304200798,
+        "joint_rmse": 0.12138502850251541
+      },
+      "all_metrics_improved": true
+    },
+    "test_half_b": {
+      "previous_family": {
+        "mae": 0.06881561875343323,
+        "mse": 0.039663609117269516,
+        "mean_mae": 0.1177886426448822,
+        "mean_rmse": 0.2690277397632599,
+        "std_mae": 0.019842594861984253,
+        "js_div": 0.2205410599708557,
+        "joint_rmse": 0.41358256340026855
+      },
+      "current_graph_refined": {
+        "mae": 0.06871993839740753,
+        "mse": 0.039660342037677765,
+        "mean_mae": 0.11760937422513962,
+        "mean_rmse": 0.26901379227638245,
+        "std_mae": 0.01983048766851425,
+        "js_div": 0.22050172090530396,
+        "joint_rmse": 0.41307905316352844
+      },
+      "improvement_pct": {
+        "mae": 0.13903872080046115,
+        "mse": 0.008236970019777181,
+        "mean_mae": 0.15219499581386275,
+        "mean_rmse": 0.005184404734513612,
+        "std_mae": 0.061016180364580126,
+        "js_div": 0.01783752447592137,
+        "joint_rmse": 0.12174358430406337
+      },
+      "all_metrics_improved": true
+    }
+  }
+}

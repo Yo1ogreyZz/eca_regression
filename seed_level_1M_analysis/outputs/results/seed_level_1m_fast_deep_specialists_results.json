@@ -1,0 +1,171 @@
+{
+  "name": "seed_level_1m_fast_deep_specialists",
+  "static_only_note": "Fast target-specific HistGradientBoosting specialists for Propagating, Chaotic, and Complex mean/std outputs using base static features plus deep rule-table invariants.",
+  "fit_s": 312.0545257499907,
+  "targets": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+  ],
+  "feature_dim": 209,
+  "model_rows": [
+    {
+      "target": 2,
+      "n_iter": 520,
+      "train_score_tail": -0.07216084815302866
+    },
+    {
+      "target": 3,
+      "n_iter": 520,
+      "train_score_tail": -0.05965005198252164
+    },
+    {
+      "target": 4,
+      "n_iter": 325,
+      "train_score_tail": -0.03706583488846335
+    },
+    {
+      "target": 7,
+      "n_iter": 313,
+      "train_score_tail": -0.004489456708144002
+    },
+    {
+      "target": 8,
+      "n_iter": 209,
+      "train_score_tail": -0.0029361427084821498
+    },
+    {
+      "target": 9,
+      "n_iter": 155,
+      "train_score_tail": -0.004940277170533902
+    }
+  ],
+  "previous_current_best_test": {
+    "mae": 0.06900814175605774,
+    "mse": 0.03986896947026253,
+    "mean_mae": 0.11805396527051926,
+    "mean_rmse": 0.2696985900402069,
+    "std_mae": 0.019962308928370476,
+    "js_div": 0.2213773876428604,
+    "joint_rmse": 0.4145604372024536
+  },
+  "direct_specialist_test": {
+    "mse": 0.04383399710059166,
+    "mae": 0.1033240258693695,
+    "mean_mae": 0.17422771453857422,
+    "mean_rmse": 0.2850305736064911,
+    "std_mae": 0.0324203297495842,
+    "js_div": 0.29377418756484985,
+    "joint_rmse": 0.5740911960601807,
+    "mean_mae_per_class": {
+      "Homogeneous": 0.005505420733243227,
+      "Blinker": 0.08217943459749222,
+      "Propagating": 0.3202778100967407,
+      "Chaotic": 0.28122973442077637,
+      "Complex": 0.18194617331027985
+    },
+    "std_mae_per_class": {
+      "Homogeneous": 0.0013803478796035051,
+      "Blinker": 0.014894290827214718,
+      "Propagating": 0.050213903188705444,
+      "Chaotic": 0.03723243623971939,
+      "Complex": 0.05838066339492798
+    },
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.8880716102943701,
+      "Blinker": 0.7522564926604373,
+      "Propagating": 0.602855091337195,
+      "Chaotic": 0.6274041655884193,
+      "Complex": 0.20472183113814912
+    }
+  },
+  "promoted_over_current_best": false,
+  "selected": {
+    "name": "current_best",
+    "val": {
+      "mse": 0.039567459374666214,
+      "mae": 0.06860023736953735,
+      "mean_mae": 0.11750149726867676,
+      "mean_rmse": 0.2688336670398712,
+      "std_mae": 0.019698964431881905,
+      "js_div": 0.22007831931114197,
+      "joint_rmse": 0.41247618198394775
+    },
+    "test": {
+      "mse": 0.03986896947026253,
+      "mae": 0.06900814175605774,
+      "mean_mae": 0.11805396527051926,
+      "mean_rmse": 0.2696985900402069,
+      "std_mae": 0.019962308928370476,
+      "js_div": 0.2213773876428604,
+      "joint_rmse": 0.4145604372024536,
+      "mean_mae_per_class": {
+        "Homogeneous": 0.004109501838684082,
+        "Blinker": 0.06807063519954681,
+        "Propagating": 0.20901672542095184,
+        "Chaotic": 0.17365342378616333,
+        "Complex": 0.1354195922613144
+      },
+      "std_mae_per_class": {
+        "Homogeneous": 0.0013803478796035051,
+        "Blinker": 0.014894290827214718,
+        "Propagating": 0.028116591274738312,
+        "Chaotic": 0.021007338538765907,
+        "Complex": 0.03441298380494118
+      },
+      "mean_pearson_per_class": {
+        "Homogeneous": 0.8966976360534613,
+        "Blinker": 0.7590464158488848,
+        "Propagating": 0.6904379476467712,
+        "Chaotic": 0.7217274901615982,
+        "Complex": 0.27474026342351576
+      }
+    },
+    "score": 0.08800155609846114,
+    "betas": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "selected_test": {
+    "mse": 0.03986896947026253,
+    "mae": 0.06900814175605774,
+    "mean_mae": 0.11805396527051926,
+    "mean_rmse": 0.2696985900402069,
+    "std_mae": 0.019962308928370476,
+    "js_div": 0.2213773876428604,
+    "joint_rmse": 0.4145604372024536,
+    "mean_mae_per_class": {
+      "Homogeneous": 0.004109501838684082,
+      "Blinker": 0.06807063519954681,
+      "Propagating": 0.20901672542095184,
+      "Chaotic": 0.17365342378616333,
+      "Complex": 0.1354195922613144
+    },
+    "std_mae_per_class": {
+      "Homogeneous": 0.0013803478796035051,
+      "Blinker": 0.014894290827214718,
+      "Propagating": 0.028116591274738312,
+      "Chaotic": 0.021007338538765907,
+      "Complex": 0.03441298380494118
+    },
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.8966976360534613,
+      "Blinker": 0.7590464158488848,
+      "Propagating": 0.6904379476467712,
+      "Chaotic": 0.7217274901615982,
+      "Complex": 0.27474026342351576
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "name": "seed_level_1m_graph_strict_refine",
+  "static_only_note": "Strict full-validation constrained blend between the current static model and rule-transition GNN heads. Uses only static rule-induced graph predictions.",
+  "fit_s": 146.91111879100208,
+  "previous_current_best_test": {
+    "mae": 0.06910429894924164,
+    "mse": 0.039873719215393066,
+    "mean_mae": 0.11823364347219467,
+    "mean_rmse": 0.2697179913520813,
+    "std_mae": 0.019974948838353157,
+    "js_div": 0.22142532467842102,
+    "joint_rmse": 0.4150649905204773
+  },
+  "promoted_over_current_best": true,
+  "selected": {
+    "name": "graph_js_strict_full_val_refine",
+    "head": "js",
+    "alpha_mean": [
+      1.1200000047683716,
+      1.027500033378601,
+      1.002500057220459,
+      1.0019999742507935,
+      1.090000033378601
+    ],
+    "alpha_std": [
+      1.1200000047683716,
+      1.1200000047683716,
+      1.055999994277954,
+      1.1150000095367432,
+      1.0
+    ],
+    "score": 0.08800155609846114,
+    "val": {
+      "mse": 0.039567459374666214,
+      "mae": 0.06860023736953735,
+      "mean_mae": 0.11750149726867676,
+      "mean_rmse": 0.2688336670398712,
+      "std_mae": 0.019698964431881905,
+      "js_div": 0.22007831931114197,
+      "joint_rmse": 0.41247618198394775
+    },
+    "test": {
+      "mse": 0.03986896947026253,
+      "mae": 0.06900814175605774,
+      "mean_mae": 0.11805396527051926,
+      "mean_rmse": 0.2696985900402069,
+      "std_mae": 0.019962308928370476,
+      "js_div": 0.2213773876428604,
+      "joint_rmse": 0.4145604372024536,
+      "mean_mae_per_class": {
+        "Homogeneous": 0.004109501838684082,
+        "Blinker": 0.06807063519954681,
+        "Propagating": 0.20901672542095184,
+        "Chaotic": 0.17365342378616333,
+        "Complex": 0.1354195922613144
+      },
+      "std_mae_per_class": {
+        "Homogeneous": 0.0013803478796035051,
+        "Blinker": 0.014894290827214718,
+        "Propagating": 0.028116591274738312,
+        "Chaotic": 0.021007338538765907,
+        "Complex": 0.03441298380494118
+      },
+      "mean_pearson_per_class": {
+        "Homogeneous": 0.8966976360534613,
+        "Blinker": 0.7590464158488848,
+        "Propagating": 0.6904379476467712,
+        "Chaotic": 0.7217274901615982,
+        "Complex": 0.27474026342351576
+      }
+    },
+    "beats_current_all": true
+  },
+  "selected_test": {
+    "mse": 0.03986896947026253,
+    "mae": 0.06900814175605774,
+    "mean_mae": 0.11805396527051926,
+    "mean_rmse": 0.2696985900402069,
+    "std_mae": 0.019962308928370476,
+    "js_div": 0.2213773876428604,
+    "joint_rmse": 0.4145604372024536,
+    "mean_mae_per_class": {
+      "Homogeneous": 0.004109501838684082,
+      "Blinker": 0.06807063519954681,
+      "Propagating": 0.20901672542095184,
+      "Chaotic": 0.17365342378616333,
+      "Complex": 0.1354195922613144
+    },
+    "std_mae_per_class": {
+      "Homogeneous": 0.0013803478796035051,
+      "Blinker": 0.014894290827214718,
+      "Propagating": 0.028116591274738312,
+      "Chaotic": 0.021007338538765907,
+      "Complex": 0.03441298380494118
+    },
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.8966976360534613,
+      "Blinker": 0.7590464158488848,
+      "Propagating": 0.6904379476467712,
+      "Chaotic": 0.7217274901615982,
+      "Complex": 0.27474026342351576
+    }
+  },
+  "candidate_rows": [
+    {
+      "name": "graph_js_strict_full_val_refine",
+      "head": "js",
+      "alpha_mean": [
+        1.1200000047683716,
+        1.027500033378601,
+        1.002500057220459,
+        1.0019999742507935,
+        1.090000033378601
+      ],
+      "alpha_std": [
+        1.1200000047683716,
+        1.1200000047683716,
+        1.055999994277954,
+        1.1150000095367432,
+        1.0
+      ],
+      "score": 0.08800155609846114,
+      "beats_current_all": true,
+      "test_mae": 0.06900814175605774,
+      "test_mse": 0.03986896947026253,
+      "test_mean_mae": 0.11805396527051926,
+      "test_mean_rmse": 0.2696985900402069,
+      "test_std_mae": 0.019962308928370476,
+      "test_js_div": 0.2213773876428604,
+      "test_joint_rmse": 0.4145604372024536
+    },
+    {
+      "name": "graph_mae_strict_full_val_refine",
+      "head": "mae",
+      "alpha_mean": [
+        1.1200000047683716,
+        1.031999945640564,
+        1.0019999742507935,
+        1.0019999742507935,
+        1.0460000038146973
+      ],
+      "alpha_std": [
+        1.1200000047683716,
+        1.1200000047683716,
+        1.0700000524520874,
+        1.0299999713897705,
+        1.0
+      ],
+      "score": 0.08801641119515294,
+      "beats_current_all": false,
+      "test_mae": 0.06910200417041779,
+      "test_mse": 0.039842069149017334,
+      "test_mean_mae": 0.11823835968971252,
+      "test_mean_rmse": 0.2695991098880768,
+      "test_std_mae": 0.019965648651123047,
+      "test_js_div": 0.22135573625564575,
+      "test_joint_rmse": 0.4150691032409668
+    },
+    {
+      "name": "graph_balanced_strict_full_val_refine",
+      "head": "balanced",
+      "alpha_mean": [
+        1.1200000047683716,
+        1.0,
+        1.0,
+        1.0,
+        1.002500057220459
+      ],
+      "alpha_std": [
+        1.1200000047683716,
+        1.1200000047683716,
+        1.090000033378601,
+        1.0,
+        1.0
+      ],
+      "score": 0.08804175670940179,
+      "beats_current_all": false,
+      "test_mae": 0.06907793879508972,
+      "test_mse": 0.03987869992852211,
+      "test_mean_mae": 0.1181907206773758,
+      "test_mean_rmse": 0.2697356641292572,
+      "test_std_mae": 0.019965168088674545,
+      "test_js_div": 0.2214018553495407,
+      "test_joint_rmse": 0.4149578809738159
+    }
+  ]
+}

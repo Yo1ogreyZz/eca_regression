@@ -1,6 +1,7 @@
 # ── Dataset (large CSV / JSON, not in repo) ───────────────────────────────────
 dataset/*.csv
 dataset/*.json
+*.zst
 
 # ── All experiment outputs ────────────────────────────────────────────────────
 outputs/
@@ -30,3 +31,13 @@ Thumbs.db
 .idea/
 .vscode/
 *.swp
+
+# ── Lightweight 1M handoff artifacts kept for notebook display ───────────────
+!seed_level_1M_analysis/outputs/
+seed_level_1M_analysis/outputs/*
+!seed_level_1M_analysis/outputs/results/
+!seed_level_1M_analysis/outputs/results/*.json
+!seed_level_1M_analysis/outputs/predictions/
+seed_level_1M_analysis/outputs/predictions/*
+!seed_level_1M_analysis/outputs/predictions/seed_level_1m_current_best_predictions.npz
+!seed_level_1M_analysis/outputs/predictions/seed_level_1m_continue_strict_rescue_predictions.npz

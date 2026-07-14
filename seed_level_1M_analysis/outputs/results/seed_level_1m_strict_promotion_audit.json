@@ -1,0 +1,61 @@
+{
+  "name": "seed_level_1m_strict_promotion_audit",
+  "main_summary_result": "seed_level_1m_residual_mlp_results.json",
+  "main_summary_figure": "Figures/01_strict_surpass_summary.png",
+  "baseline_test": {
+    "mae": 0.07301134616136551,
+    "mse": 0.043593693524599075,
+    "mean_mae": 0.125990092754364,
+    "mean_rmse": 0.283186674118042,
+    "std_mae": 0.020032601431012154,
+    "js_div": 0.24097664654254913,
+    "joint_rmse": 0.44062647223472595
+  },
+  "long_overtrain_test": {
+    "mae": 0.07851216942071915,
+    "mse": 0.040306951850652695,
+    "mean_mae": 0.13697992265224457,
+    "mean_rmse": 0.27133455872535706,
+    "std_mae": 0.020044425502419472,
+    "js_div": 0.24292205274105072,
+    "joint_rmse": 0.4649645686149597
+  },
+  "long_overtrain_beats_baseline": {
+    "mae": false,
+    "mse": true,
+    "mean_mae": false,
+    "mean_rmse": true,
+    "std_mae": false,
+    "js_div": false,
+    "joint_rmse": false
+  },
+  "long_overtrain_strictly_promoted": false,
+  "ridge_stack_test": {
+    "mae": 0.09472394734621048,
+    "mse": 0.03942105546593666,
+    "mean_mae": 0.15374945104122162,
+    "mean_rmse": 0.2690715789794922,
+    "std_mae": 0.03569842875003815,
+    "js_div": 0.26184186339378357,
+    "joint_rmse": 0.505504846572876
+  },
+  "ridge_stack_beats_baseline": {
+    "mae": false,
+    "mse": true,
+    "mean_mae": false,
+    "mean_rmse": true,
+    "std_mae": false,
+    "js_div": false,
+    "joint_rmse": false
+  },
+  "ridge_stack_strictly_promoted": false,
+  "decision": "Kept the original early-stopped residual MLP as the main 01_strict_surpass_summary.png because neither the overtrained model/blend nor ridge stack improved all core metrics. Overtraining improved MSE and Pearson r but worsened MAE/std/joint errors.",
+  "saved_diagnostics": [
+    "outputs/results/seed_level_1m_long_overtrain_mlp_results.json",
+    "outputs/predictions/seed_level_1m_long_overtrain_mlp_predictions.npz",
+    "outputs/results/seed_level_1m_promoted_long_overtrain_results.json",
+    "outputs/predictions/seed_level_1m_promoted_long_overtrain_predictions.npz",
+    "outputs/results/seed_level_1m_ridge_stack_probe_results.json",
+    "outputs/predictions/seed_level_1m_ridge_stack_probe_predictions.npz"
+  ]
+}

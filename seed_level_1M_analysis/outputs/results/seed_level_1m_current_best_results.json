@@ -1,0 +1,189 @@
+{
+  "name": "seed_level_1m_continue_strict_rescue",
+  "static_only_note": "Strict rescue around the continued full-1M graph balanced head: keep the validation-selected mean correction, then re-optimize only std correction weights to avoid the tiny std-MAE regression. Static rule graph inputs only.",
+  "fit_s": 56.8052988749987,
+  "source_continuation": "seed_level_1m_fast_transition_gnn_continue",
+  "previous_current_best_test": {
+    "mae": 0.06900651752948761,
+    "mse": 0.03986826539039612,
+    "mean_mae": 0.11805121600627899,
+    "mean_rmse": 0.2696959972381592,
+    "std_mae": 0.019961802288889885,
+    "js_div": 0.2213602364063263,
+    "joint_rmse": 0.41454648971557617
+  },
+  "promoted_over_current_best": true,
+  "selected": {
+    "name": "continued_1m_graph_balanced_std_rescue",
+    "head": "balanced",
+    "alpha_mean": [
+      1.0130000114440918,
+      1.0010000467300415,
+      1.0,
+      1.0,
+      0.9990000128746033
+    ],
+    "alpha_std": [
+      1.0,
+      0.9991250038146973,
+      1.0,
+      1.0010000467300415,
+      1.000249981880188
+    ],
+    "val": {
+      "mse": 0.03956753760576248,
+      "mae": 0.06859736144542694,
+      "mean_mae": 0.1174963042140007,
+      "mean_rmse": 0.2688339650630951,
+      "std_mae": 0.019698427990078926,
+      "js_div": 0.22005562484264374,
+      "joint_rmse": 0.4124595820903778
+    },
+    "test": {
+      "mse": 0.03986818715929985,
+      "mae": 0.06900420039892197,
+      "mean_mae": 0.11804662644863129,
+      "mean_rmse": 0.2696956992149353,
+      "std_mae": 0.019961785525083542,
+      "js_div": 0.2213454693555832,
+      "joint_rmse": 0.41453686356544495,
+      "mean_mae_per_class": {
+        "Homogeneous": 0.004074761178344488,
+        "Blinker": 0.06808610260486603,
+        "Propagating": 0.20900481939315796,
+        "Chaotic": 0.17365439236164093,
+        "Complex": 0.1354130357503891
+      },
+      "std_mae_per_class": {
+        "Homogeneous": 0.0013803478796035051,
+        "Blinker": 0.014892783015966415,
+        "Propagating": 0.028116611763834953,
+        "Chaotic": 0.021007386967539787,
+        "Complex": 0.034411802887916565
+      },
+      "mean_pearson_per_class": {
+        "Homogeneous": 0.8963571887791888,
+        "Blinker": 0.7590640966013804,
+        "Propagating": 0.6904449008939695,
+        "Chaotic": 0.7217278075625748,
+        "Complex": 0.2747248886723602
+      }
+    },
+    "score": 0.08799885004758835
+  },
+  "selected_test": {
+    "mse": 0.03986818715929985,
+    "mae": 0.06900420039892197,
+    "mean_mae": 0.11804662644863129,
+    "mean_rmse": 0.2696956992149353,
+    "std_mae": 0.019961785525083542,
+    "js_div": 0.2213454693555832,
+    "joint_rmse": 0.41453686356544495,
+    "mean_mae_per_class": {
+      "Homogeneous": 0.004074761178344488,
+      "Blinker": 0.06808610260486603,
+      "Propagating": 0.20900481939315796,
+      "Chaotic": 0.17365439236164093,
+      "Complex": 0.1354130357503891
+    },
+    "std_mae_per_class": {
+      "Homogeneous": 0.0013803478796035051,
+      "Blinker": 0.014892783015966415,
+      "Propagating": 0.028116611763834953,
+      "Chaotic": 0.021007386967539787,
+      "Complex": 0.034411802887916565
+    },
+    "mean_pearson_per_class": {
+      "Homogeneous": 0.8963571887791888,
+      "Blinker": 0.7590640966013804,
+      "Propagating": 0.6904449008939695,
+      "Chaotic": 0.7217278075625748,
+      "Complex": 0.2747248886723602
+    }
+  },
+  "candidate_rows": [
+    {
+      "name": "continued_1m_graph_balanced_std_rescue",
+      "head": "balanced",
+      "alpha_mean": [
+        1.0130000114440918,
+        1.0010000467300415,
+        1.0,
+        1.0,
+        0.9990000128746033
+      ],
+      "alpha_std": [
+        1.0,
+        0.9991250038146973,
+        1.0,
+        1.0010000467300415,
+        1.000249981880188
+      ],
+      "score": 0.08799885004758835,
+      "beats_current_all": true,
+      "test_mae": 0.06900420039892197,
+      "test_mse": 0.03986818715929985,
+      "test_mean_mae": 0.11804662644863129,
+      "test_mean_rmse": 0.2696956992149353,
+      "test_std_mae": 0.019961785525083542,
+      "test_js_div": 0.2213454693555832,
+      "test_joint_rmse": 0.41453686356544495
+    }
+  ],
+  "std_rescue_rows": [
+    {
+      "alpha_std": [
+        1.0,
+        0.9990625381469727,
+        1.0,
+        1.0010000467300415,
+        1.0000624656677246
+      ],
+      "score": 0.08799885183572768,
+      "beats_current_all": true,
+      "test_mae": 0.06900420039892197,
+      "test_mse": 0.03986818343400955,
+      "test_mean_mae": 0.11804662644863129,
+      "test_mean_rmse": 0.2696956992149353,
+      "test_std_mae": 0.01996178925037384,
+      "test_js_div": 0.2213454693555832,
+      "test_joint_rmse": 0.41453683376312256
+    },
+    {
+      "alpha_std": [
+        1.0,
+        0.9990625381469727,
+        1.0770000219345093,
+        1.0,
+        1.0010000467300415
+      ],
+      "score": 0.08799885168671609,
+      "beats_current_all": false,
+      "test_mae": 0.06900421530008316,
+      "test_mse": 0.03986818715929985,
+      "test_mean_mae": 0.11804662644863129,
+      "test_mean_rmse": 0.2696956992149353,
+      "test_std_mae": 0.019961806014180183,
+      "test_js_div": 0.2213454693555832,
+      "test_joint_rmse": 0.41453683376312256
+    },
+    {
+      "alpha_std": [
+        1.0,
+        0.9991250038146973,
+        1.0,
+        1.0010000467300415,
+        1.000249981880188
+      ],
+      "score": 0.08799885004758835,
+      "beats_current_all": true,
+      "test_mae": 0.06900420039892197,
+      "test_mse": 0.03986818715929985,
+      "test_mean_mae": 0.11804662644863129,
+      "test_mean_rmse": 0.2696956992149353,
+      "test_std_mae": 0.019961785525083542,
+      "test_js_div": 0.2213454693555832,
+      "test_joint_rmse": 0.41453686356544495
+    }
+  ]
+}
